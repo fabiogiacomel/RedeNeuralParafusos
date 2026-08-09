@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="pcb_fixture">
+
+  <xacro:macro name="pcb_fixture" params="prefix parent *origin pitch_deg:=6.0 roll_deg:=-5.0">
+
+    <!-- Junta de posicionamento na bancada -->
+    <joint name="${prefix}fixture_base_joint" type="fixed">
+      <xacro:insert_block name="origin" />
+      <parent link="${parent}" />
+      <child link="${prefix}fixture_mount" />
+    </joint>
+
+    <!-- Base do suporte inclinado -->
+    <link name="${prefix}fixture_mount">
+      <visual>
+        <origin xyz="0 0 0.02" rpy="0 0 0" />
+        <geometry>
+          <box size="0.30 0.24 0.04" />
+        </geometry>
+        <material name="aluminum">
+          <color rgba="0.7 0.7 0.72 1.0" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0.02" rpy="0 0 0" />
+        <geometry>
+          <box size="0.30 0.24 0.04" />
+        </geometry>
+      </collision>
+    </link>
+
+    <!-- Junta com inclinação física da PCB (Roll e Pitch) -->
+    <joint name="${prefix}pcb_tilt_joint" type="fixed">
+      <origin xyz="0 0 0.04" rpy="${roll_deg * pi / 180.0} ${pitch_deg * pi / 180.0} 0" />
+      <parent link="${prefix}fixture_mount" />
+      <child link="${prefix}pcb_board" />
+    </joint>
+
+    <!-- Placa Eletrônica PCB (e-waste) -->
+    <link name="${prefix}pcb_board">
+      <visual>
+        <origin xyz="0 0 0.0016" rpy="0 0 0" />
+        <geometry>
+          <box size="0.22 0.16 0.0032" />
+        </geometry>
+        <material name="pcb_green">
+          <color rgba="0.05 0.35 0.12 1.0" />
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0.0016" rpy="0 0 0" />
+        <geometry>
+          <box size="0.22 0.16 0.0032" />
+        </geometry>
+      </collision>
+    </link>
+
+  </xacro:macro>
+
+</robot>
