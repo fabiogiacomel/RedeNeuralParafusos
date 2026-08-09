@@ -1,0 +1,254 @@
+[
+  {
+    "candidate_id": 1,
+    "center": {
+      "x": 110,
+      "y": 500
+    },
+    "radius": 25.38,
+    "combined_math_score": 0.959,
+    "feature_vector": [
+      0.9,
+      25.3797,
+      0.9542,
+      141.1307,
+      138.181
+    ],
+    "predicted_class": "phillips",
+    "confidence": 0.9959
+  },
+  {
+    "candidate_id": 2,
+    "center": {
+      "x": 710,
+      "y": 160
+    },
+    "radius": 21.46,
+    "combined_math_score": 0.8966,
+    "feature_vector": [
+      0.9056,
+      21.4553,
+      0.9784,
+      121.6022,
+      51.1057
+    ],
+    "predicted_class": "fenda",
+    "confidence": 0.9997
+  },
+  {
+    "candidate_id": 3,
+    "center": {
+      "x": 90,
+      "y": 90
+    },
+    "radius": 25.69,
+    "combined_math_score": 0.8759,
+    "feature_vector": [
+      0.9037,
+      25.6887,
+      0.9624,
+      62.7253,
+      75.0789
+    ],
+    "predicted_class": "phillips",
+    "confidence": 0.9999
+  },
+  {
+    "candidate_id": 4,
+    "center": {
+      "x": 700,
+      "y": 520
+    },
+    "radius": 17.79,
+    "combined_math_score": 0.8493,
+    "feature_vector": [
+      0.9,
+      17.7874,
+      0.9687,
+      42.6164,
+      167.8528
+    ],
+    "predicted_class": "allen",
+    "confidence": 1.0
+  },
+  {
+    "candidate_id": 5,
+    "center": {
+      "x": 660,
+      "y": 460
+    },
+    "radius": 27.14,
+    "combined_math_score": 0.8305,
+    "feature_vector": [
+      0.9,
+      27.1422,
+      0.9866,
+      114.8329,
+      24.0608
+    ],
+    "predicted_class": "non_screw",
+    "confidence": 0.999
+  },
+  {
+    "candidate_id": 6,
+    "center": {
+      "x": 160,
+      "y": 480
+    },
+    "radius": 10.41,
+    "combined_math_score": 0.7751,
+    "feature_vector": [
+      0.919,
+      10.4084,
+      0.9516,
+      212.7926,
+      4.9167
+    ],
+    "predicted_class": "non_screw",
+    "confidence": 1.0
+  },
+  {
+    "candidate_id": 7,
+    "center": {
+      "x": 620,
+      "y": 140
+    },
+    "radius": 9.91,
+    "combined_math_score": 0.7743,
+    "feature_vector": [
+      0.9217,
+      9.9084,
+      0.9726,
+      237.9178,
+      1.3721
+    ],
+    "predicted_class": "non_screw",
+    "confidence": 1.0
+  },
+  {
+    "candidate_id": 8,
+    "center": {
+      "x": 220,
+      "y": 150
+    },
+    "radius": 9.91,
+    "combined_math_score": 0.7742,
+    "feature_vector": [
+      0.9217,
+      9.9084,
+      0.9723,
+      238.3057,
+      1.3721
+    ],
+    "predicted_class": "non_screw",
+    "confidence": 1.0
+  },
+  {
+    "candidate_id": 9,
+    "center": {
+      "x": 657,
+      "y": 477
+    },
+    "radius": 16.0,
+    "combined_math_score": 0.749,
+    "feature_vector": [
+      0.9,
+      16.0,
+      0.877,
+      60.7098,
+      38.2522
+    ],
+    "predicted_class": "non_screw",
+    "confidence": 0.9913
+  },
+  {
+    "candidate_id": 10,
+    "center": {
+      "x": 133,
+      "y": 500
+    },
+    "radius": 17.0,
+    "combined_math_score": 0.686,
+    "feature_vector": [
+      0.9,
+      17.0,
+      0.5721,
+      86.5591,
+      35.0358
+    ],
+    "predicted_class": "fenda",
+    "confidence": 0.6531
+  },
+  {
+    "candidate_id": 11,
+    "center": {
+      "x": 680,
+      "y": 80
+    },
+    "radius": 25.2,
+    "combined_math_score": 0.6756,
+    "feature_vector": [
+      0.9056,
+      25.1963,
+      0.9993,
+      19.8624,
+      23.8901
+    ],
+    "predicted_class": "non_screw",
+    "confidence": 0.9835
+  },
+  {
+    "candidate_id": 12,
+    "center": {
+      "x": 241,
+      "y": 155
+    },
+    "radius": 22.0,
+    "combined_math_score": 0.6463,
+    "feature_vector": [
+      0.9,
+      22.0,
+      0.8595,
+      41.0807,
+      15.337
+    ],
+    "predicted_class": "uncertain",
+    "confidence": 0.4233
+  },
+  {
+    "candidate_id": 13,
+    "center": {
+      "x": 475,
+      "y": 145
+    },
+    "radius": 29.0,
+    "combined_math_score": 0.627,
+    "feature_vector": [
+      0.9,
+      29.0,
+      0.9589,
+      27.7516,
+      4.3555
+    ],
+    "predicted_class": "non_screw",
+    "confidence": 0.9983
+  },
+  {
+    "candidate_id": 14,
+    "center": {
+      "x": 459,
+      "y": 238
+    },
+    "radius": 34.0,
+    "combined_math_score": 0.6136,
+    "feature_vector": [
+      0.9,
+      34.0,
+      0.8483,
+      41.1839,
+      3.7381
+    ],
+    "predicted_class": "non_screw",
+    "confidence": 0.9869
+  }
+]

@@ -1,0 +1,3242 @@
+[
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 1,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9986,
+    "pose": {
+      "position": {
+        "x": 0.18421,
+        "y": -0.08366,
+        "z": 0.35702
+      },
+      "orientation": {
+        "x": -0.05376,
+        "y": 0.04366,
+        "z": 0.10321,
+        "w": 0.99225
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0977,
+      "ny": -0.0977,
+      "nz": 0.9904
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.09767488790273711,
+        0.09774229110912927,
+        -0.990407017746707
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 2,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9763,
+    "pose": {
+      "position": {
+        "x": -0.03415,
+        "y": -0.00286,
+        "z": 0.34665
+      },
+      "orientation": {
+        "x": -0.01105,
+        "y": 0.01741,
+        "z": -0.03356,
+        "w": 0.99922
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0232,
+      "ny": -0.034,
+      "nz": 0.9991
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.023249706629295954,
+        0.034043025658175304,
+        -0.9991499004382118
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 3,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9617,
+    "pose": {
+      "position": {
+        "x": 0.03526,
+        "y": 0.01484,
+        "z": 0.35488
+      },
+      "orientation": {
+        "x": -0.05814,
+        "y": 0.08392,
+        "z": 0.00127,
+        "w": 0.99477
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1155,
+      "ny": -0.1671,
+      "nz": 0.9792
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.11546787090743518,
+        0.16711068495515258,
+        -0.979153302482264
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 4,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9681,
+    "pose": {
+      "position": {
+        "x": 0.03499,
+        "y": 0.00299,
+        "z": 0.35247
+      },
+      "orientation": {
+        "x": -0.07772,
+        "y": 0.05241,
+        "z": -0.0014,
+        "w": 0.9956
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1549,
+      "ny": -0.1041,
+      "nz": 0.9824
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.15489976528991992,
+        0.10413904308551006,
+        -0.9824261409481947
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 5,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.8972,
+    "pose": {
+      "position": {
+        "x": -0.02067,
+        "y": -0.03398,
+        "z": 0.34454
+      },
+      "orientation": {
+        "x": -0.07257,
+        "y": 0.09178,
+        "z": -0.04472,
+        "w": 0.99212
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1522,
+      "ny": -0.1756,
+      "nz": 0.9726
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.15219699895296743,
+        0.17561840201904258,
+        -0.9726223575375945
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 6,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.901,
+    "pose": {
+      "position": {
+        "x": 0.01971,
+        "y": -0.03432,
+        "z": 0.34781
+      },
+      "orientation": {
+        "x": -0.02433,
+        "y": 0.03896,
+        "z": -0.05216,
+        "w": 0.99758
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0526,
+      "ny": -0.0752,
+      "nz": 0.9958
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.052608543622225355,
+        0.07520213265387932,
+        -0.99577958423652
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 7,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9227,
+    "pose": {
+      "position": {
+        "x": 0.00801,
+        "y": -0.034,
+        "z": 0.34486
+      },
+      "orientation": {
+        "x": -0.00635,
+        "y": 0.05962,
+        "z": -0.04388,
+        "w": 0.99724
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0179,
+      "ny": -0.1184,
+      "nz": 0.9928
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.01788874645359023,
+        0.11836350263066175,
+        -0.992809183073626
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 8,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9219,
+    "pose": {
+      "position": {
+        "x": 0.01399,
+        "y": -0.03449,
+        "z": 0.34984
+      },
+      "orientation": {
+        "x": -0.07782,
+        "y": 0.0682,
+        "z": -0.045,
+        "w": 0.99361
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1608,
+      "ny": -0.1285,
+      "nz": 0.9786
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.1607863616454244,
+        0.12852117438681712,
+        -0.978585741589903
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 9,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9643,
+    "pose": {
+      "position": {
+        "x": 0.03487,
+        "y": -0.01462,
+        "z": 0.35122
+      },
+      "orientation": {
+        "x": -0.0282,
+        "y": 0.05143,
+        "z": 0.00041,
+        "w": 0.99828
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0563,
+      "ny": -0.1027,
+      "nz": 0.9931
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.0562537239392442,
+        0.10270975944058587,
+        -0.9931194408824269
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 10,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9555,
+    "pose": {
+      "position": {
+        "x": 0.0142,
+        "y": 0.03472,
+        "z": 0.3548
+      },
+      "orientation": {
+        "x": -0.0824,
+        "y": 0.0766,
+        "z": -0.03081,
+        "w": 0.99317
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1684,
+      "ny": -0.1471,
+      "nz": 0.9747
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.1683995059324815,
+        0.14707309374921465,
+        -0.9746851345417816
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 11,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9761,
+    "pose": {
+      "position": {
+        "x": -0.03441,
+        "y": 0.02042,
+        "z": 0.34899
+      },
+      "orientation": {
+        "x": -0.06044,
+        "y": 0.097,
+        "z": -0.02496,
+        "w": 0.99313
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1249,
+      "ny": -0.1896,
+      "nz": 0.9739
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.1248887623217478,
+        0.1896497045618567,
+        -0.973876679362096
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 12,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9667,
+    "pose": {
+      "position": {
+        "x": 0.03492,
+        "y": -0.00287,
+        "z": 0.35183
+      },
+      "orientation": {
+        "x": -0.06712,
+        "y": 0.06482,
+        "z": 0.00063,
+        "w": 0.99564
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1336,
+      "ny": -0.1292,
+      "nz": 0.9826
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.13358210892611447,
+        0.1291538227685559,
+        -0.9825859302061678
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 13,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9535,
+    "pose": {
+      "position": {
+        "x": 0.00831,
+        "y": 0.03497,
+        "z": 0.35733
+      },
+      "orientation": {
+        "x": -0.07802,
+        "y": 0.10109,
+        "z": -0.02671,
+        "w": 0.99145
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1601,
+      "ny": -0.1963,
+      "nz": 0.9674
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.16011388642998461,
+        0.1962804170124444,
+        -0.9673869656294254
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 14,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9499,
+    "pose": {
+      "position": {
+        "x": -0.00944,
+        "y": 0.03452,
+        "z": 0.35254
+      },
+      "orientation": {
+        "x": -0.05939,
+        "y": 0.06308,
+        "z": -0.02953,
+        "w": 0.9958
+      }
+    },
+    "surface_normal": {
+      "nx": -0.122,
+      "ny": -0.1221,
+      "nz": 0.985
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.1220029381057704,
+        0.12213022991495956,
+        -0.9849870506938041
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 15,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.978,
+    "pose": {
+      "position": {
+        "x": -0.03397,
+        "y": -0.0086,
+        "z": 0.34462
+      },
+      "orientation": {
+        "x": -0.05717,
+        "y": 0.07946,
+        "z": -0.02765,
+        "w": 0.99481
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1181,
+      "ny": -0.1549,
+      "nz": 0.9808
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.11813906474513322,
+        0.15493692581246146,
+        -0.980835210624562
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 16,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9743,
+    "pose": {
+      "position": {
+        "x": -0.03415,
+        "y": 0.0029,
+        "z": 0.3465
+      },
+      "orientation": {
+        "x": -0.03862,
+        "y": 0.09064,
+        "z": -0.02676,
+        "w": 0.99477
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0817,
+      "ny": -0.1783,
+      "nz": 0.9806
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08168699631923203,
+        0.17826013617380945,
+        -0.9805868439274702
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 17,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9755,
+    "pose": {
+      "position": {
+        "x": -0.03397,
+        "y": -0.01435,
+        "z": 0.34471
+      },
+      "orientation": {
+        "x": -0.01618,
+        "y": 0.07772,
+        "z": -0.02745,
+        "w": 0.99647
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0365,
+      "ny": -0.154,
+      "nz": 0.9874
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.0365157410567183,
+        0.15399520439310846,
+        -0.9873966161978699
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 18,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9578,
+    "pose": {
+      "position": {
+        "x": 0.03485,
+        "y": 0.00885,
+        "z": 0.35093
+      },
+      "orientation": {
+        "x": -0.05799,
+        "y": 0.0551,
+        "z": 0.00207,
+        "w": 0.99679
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1154,
+      "ny": -0.1101,
+      "nz": 0.9872
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.11536988696262925,
+        0.11008710329141239,
+        -0.9872034333768983
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 19,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9451,
+    "pose": {
+      "position": {
+        "x": 0.03551,
+        "y": 0.02074,
+        "z": 0.35648
+      },
+      "orientation": {
+        "x": -0.04039,
+        "y": 0.08515,
+        "z": 0.0108,
+        "w": 0.99549
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0786,
+      "ny": -0.1704,
+      "nz": 0.9822
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.07857377187769211,
+        0.1703982237241469,
+        -0.9822375515752633
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 20,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9172,
+    "pose": {
+      "position": {
+        "x": -0.00921,
+        "y": -0.03415,
+        "z": 0.34608
+      },
+      "orientation": {
+        "x": -0.05684,
+        "y": 0.07524,
+        "z": -0.05135,
+        "w": 0.99422
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1208,
+      "ny": -0.1438,
+      "nz": 0.9822
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.1207588134851636,
+        0.14376541329668713,
+        -0.982216277051693
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 21,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9586,
+    "pose": {
+      "position": {
+        "x": 0.03489,
+        "y": -0.02044,
+        "z": 0.35175
+      },
+      "orientation": {
+        "x": -0.04276,
+        "y": 0.07386,
+        "z": 0.001,
+        "w": 0.99635
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0851,
+      "ny": -0.1473,
+      "nz": 0.9854
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08505047093211576,
+        0.147259045556875,
+        -0.985434518827052
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 22,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9733,
+    "pose": {
+      "position": {
+        "x": -0.03436,
+        "y": 0.00875,
+        "z": 0.34877
+      },
+      "orientation": {
+        "x": -0.00564,
+        "y": 0.04011,
+        "z": -0.02667,
+        "w": 0.99882
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0134,
+      "ny": -0.0798,
+      "nz": 0.9967
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.013399684945090225,
+        0.07982322773951755,
+        -0.9967189677921342
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 23,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9198,
+    "pose": {
+      "position": {
+        "x": -0.00347,
+        "y": -0.03412,
+        "z": 0.34567
+      },
+      "orientation": {
+        "x": -0.05469,
+        "y": 0.05683,
+        "z": -0.0448,
+        "w": 0.99588
+      }
+    },
+    "surface_normal": {
+      "nx": -0.114,
+      "ny": -0.1083,
+      "nz": 0.9876
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.11401251140148819,
+        0.10829298021818654,
+        -0.98755950589288
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 24,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.8978,
+    "pose": {
+      "position": {
+        "x": -0.01499,
+        "y": -0.03412,
+        "z": 0.3456
+      },
+      "orientation": {
+        "x": -0.04784,
+        "y": 0.07225,
+        "z": -0.04793,
+        "w": 0.99508
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1021,
+      "ny": -0.1392,
+      "nz": 0.985
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.10213659896588581,
+        0.13920997113305825,
+        -0.9849815729691672
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 25,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9657,
+    "pose": {
+      "position": {
+        "x": 0.03499,
+        "y": -0.00877,
+        "z": 0.35235
+      },
+      "orientation": {
+        "x": -0.00079,
+        "y": 0.05208,
+        "z": 0.00343,
+        "w": 0.99864
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0012,
+      "ny": -0.104,
+      "nz": 0.9946
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.0012142027143264924,
+        0.10401879061486347,
+        -0.9945745909235716
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 26,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9519,
+    "pose": {
+      "position": {
+        "x": -0.00356,
+        "y": 0.03446,
+        "z": 0.35193
+      },
+      "orientation": {
+        "x": -0.03232,
+        "y": 0.09854,
+        "z": -0.02881,
+        "w": 0.99419
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0699,
+      "ny": -0.1941,
+      "nz": 0.9785
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.0699328101415749,
+        0.19407127396396373,
+        -0.9784915649548066
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 27,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.897,
+    "pose": {
+      "position": {
+        "x": 0.00233,
+        "y": -0.03405,
+        "z": 0.34513
+      },
+      "orientation": {
+        "x": -0.03449,
+        "y": 0.05599,
+        "z": -0.04916,
+        "w": 0.99662
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0743,
+      "ny": -0.1082,
+      "nz": 0.9914
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.07426109719645119,
+        0.10820562395110098,
+        -0.9913510137123643
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 28,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9696,
+    "pose": {
+      "position": {
+        "x": -0.03448,
+        "y": 0.0146,
+        "z": 0.34977
+      },
+      "orientation": {
+        "x": -0.0469,
+        "y": 0.04634,
+        "z": -0.02595,
+        "w": 0.99749
+      }
+    },
+    "surface_normal": {
+      "nx": -0.096,
+      "ny": -0.09,
+      "nz": 0.9913
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.09596123404829537,
+        0.09001526334942211,
+        -0.9913065590038546
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 29,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9779,
+    "pose": {
+      "position": {
+        "x": -0.03408,
+        "y": -0.02015,
+        "z": 0.34586
+      },
+      "orientation": {
+        "x": -0.00877,
+        "y": 0.03896,
+        "z": -0.02935,
+        "w": 0.99877
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0198,
+      "ny": -0.0773,
+      "nz": 0.9968
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.019805560153216422,
+        0.07731515640098485,
+        -0.9968099650272908
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 30,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9464,
+    "pose": {
+      "position": {
+        "x": 0.02009,
+        "y": 0.03473,
+        "z": 0.35491
+      },
+      "orientation": {
+        "x": -0.02459,
+        "y": 0.05538,
+        "z": -0.03209,
+        "w": 0.99765
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0526,
+      "ny": -0.1089,
+      "nz": 0.9927
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.05261482617385213,
+        0.10892973738640924,
+        -0.9926560292365243
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 31,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9461,
+    "pose": {
+      "position": {
+        "x": 0.00236,
+        "y": 0.03467,
+        "z": 0.35431
+      },
+      "orientation": {
+        "x": 0.01574,
+        "y": 0.04198,
+        "z": -0.0333,
+        "w": 0.99844
+      }
+    },
+    "surface_normal": {
+      "nx": 0.0286,
+      "ny": -0.0849,
+      "nz": 0.996
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        -0.02862772813070482,
+        0.08488265193819479,
+        -0.9959796125333158
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 32,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9631,
+    "pose": {
+      "position": {
+        "x": -0.02164,
+        "y": 0.03447,
+        "z": 0.35287
+      },
+      "orientation": {
+        "x": -0.04147,
+        "y": 0.08669,
+        "z": -0.02238,
+        "w": 0.99512
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0864,
+      "ny": -0.1707,
+      "nz": 0.9815
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08641068376738797,
+        0.17068737388593314,
+        -0.9815289166024486
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 33,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9062,
+    "pose": {
+      "position": {
+        "x": -0.01469,
+        "y": 0.03433,
+        "z": 0.35109
+      },
+      "orientation": {
+        "x": -0.04447,
+        "y": 0.06766,
+        "z": -0.04894,
+        "w": 0.99551
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0952,
+      "ny": -0.1304,
+      "nz": 0.9869
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.09517200630167509,
+        0.13035823635559451,
+        -0.9868885547166778
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 34,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9923,
+    "pose": {
+      "position": {
+        "x": -0.0274,
+        "y": 0.03446,
+        "z": 0.35147
+      },
+      "orientation": {
+        "x": -0.02459,
+        "y": 0.04954,
+        "z": -0.10264,
+        "w": 0.99318
+      }
+    },
+    "surface_normal": {
+      "nx": -0.059,
+      "ny": -0.0934,
+      "nz": 0.9939
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.059019750794124776,
+        0.09335093959191483,
+        -0.9938824231736398
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 35,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9992,
+    "pose": {
+      "position": {
+        "x": -0.0338,
+        "y": -0.02651,
+        "z": 0.34117
+      },
+      "orientation": {
+        "x": -0.02153,
+        "y": 0.08254,
+        "z": -0.07851,
+        "w": 0.99326
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0557,
+      "ny": -0.1606,
+      "nz": 0.9854
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.05572102767980227,
+        0.160587580982305,
+        -0.9854475104786447
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 36,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9993,
+    "pose": {
+      "position": {
+        "x": -0.02688,
+        "y": -0.034,
+        "z": 0.34307
+      },
+      "orientation": {
+        "x": -0.06137,
+        "y": 0.03015,
+        "z": -0.06848,
+        "w": 0.99531
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1263,
+      "ny": -0.0516,
+      "nz": 0.9906
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.12629554417179875,
+        0.05161500271155274,
+        -0.9906489423693117
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 37,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9993,
+    "pose": {
+      "position": {
+        "x": -0.03464,
+        "y": 0.02666,
+        "z": 0.34906
+      },
+      "orientation": {
+        "x": -0.03205,
+        "y": 0.06266,
+        "z": -0.079,
+        "w": 0.99439
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0736,
+      "ny": -0.1195,
+      "nz": 0.9901
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.07363292887830422,
+        0.11954389074004225,
+        -0.9900946671765966
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 38,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9994,
+    "pose": {
+      "position": {
+        "x": 0.02647,
+        "y": -0.03456,
+        "z": 0.3492
+      },
+      "orientation": {
+        "x": -0.0469,
+        "y": 0.04852,
+        "z": -0.01313,
+        "w": 0.99763
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0949,
+      "ny": -0.0956,
+      "nz": 0.9909
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.09485762237292589,
+        0.09557452390600497,
+        -0.9908922957909684
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 39,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9971,
+    "pose": {
+      "position": {
+        "x": 0.02678,
+        "y": 0.03461,
+        "z": 0.35262
+      },
+      "orientation": {
+        "x": -0.00048,
+        "y": 0.06312,
+        "z": -0.06585,
+        "w": 0.99583
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0093,
+      "ny": -0.1256,
+      "nz": 0.992
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.009260107271431806,
+        0.1256412483498031,
+        -0.9920325232200933
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 40,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.7187,
+    "pose": {
+      "position": {
+        "x": 0.17968,
+        "y": -0.07849,
+        "z": 0.35543
+      },
+      "orientation": {
+        "x": -0.05805,
+        "y": 0.03536,
+        "z": 0.15971,
+        "w": 0.98482
+      }
+    },
+    "surface_normal": {
+      "nx": -0.103,
+      "ny": -0.0882,
+      "nz": 0.9908
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.10304747348413033,
+        0.08819419721003366,
+        -0.9907588010141597
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 41,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9975,
+    "pose": {
+      "position": {
+        "x": 0.03449,
+        "y": -0.02703,
+        "z": 0.34932
+      },
+      "orientation": {
+        "x": -0.02713,
+        "y": 0.042,
+        "z": -0.05152,
+        "w": 0.99742
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0585,
+      "ny": -0.081,
+      "nz": 0.995
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.05845079246157757,
+        0.08097906389136135,
+        -0.9950004502872812
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 42,
+    "status": "UNCERTAIN",
+    "screw_class": "uncertain",
+    "confidence": 0.5909,
+    "pose": {
+      "position": {
+        "x": -0.16428,
+        "y": -0.11006,
+        "z": 0.3253
+      },
+      "orientation": {
+        "x": -0.03317,
+        "y": 0.04082,
+        "z": 0.00136,
+        "w": 0.99861
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0661,
+      "ny": -0.0816,
+      "nz": 0.9945
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.0661397836991053,
+        0.08162633507848494,
+        -0.9944660227649261
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 43,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "phillips",
+    "confidence": 0.9994,
+    "pose": {
+      "position": {
+        "x": -0.16832,
+        "y": -0.11375,
+        "z": 0.32592
+      },
+      "orientation": {
+        "x": -0.04326,
+        "y": 0.04397,
+        "z": 0.07194,
+        "w": 0.9955
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0798,
+      "ny": -0.0938,
+      "nz": 0.9924
+    },
+    "disassembly_command": {
+      "tool_type": "PH2",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.07980590976925662,
+        0.093771129259098,
+        -0.9923900402983572
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 44,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "phillips",
+    "confidence": 0.996,
+    "pose": {
+      "position": {
+        "x": -0.16877,
+        "y": 0.11673,
+        "z": 0.34978
+      },
+      "orientation": {
+        "x": -0.0452,
+        "y": 0.05073,
+        "z": 0.0674,
+        "w": 0.99541
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0831,
+      "ny": -0.1071,
+      "nz": 0.9908
+    },
+    "disassembly_command": {
+      "tool_type": "PH2",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08313882955767012,
+        0.10709497331017505,
+        -0.9907666736984413
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 45,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "phillips",
+    "confidence": 0.7153,
+    "pose": {
+      "position": {
+        "x": -0.00291,
+        "y": 0.00058,
+        "z": 0.34749
+      },
+      "orientation": {
+        "x": -0.03067,
+        "y": 0.09368,
+        "z": 0.06683,
+        "w": 0.99288
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0484,
+      "ny": -0.1901,
+      "nz": 0.9806
+    },
+    "disassembly_command": {
+      "tool_type": "PH2",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.04837426676354659,
+        0.19013508977156457,
+        -0.9805654378738058
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 46,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "fenda",
+    "confidence": 0.9947,
+    "pose": {
+      "position": {
+        "x": 0.12864,
+        "y": -0.09409,
+        "z": 0.35134
+      },
+      "orientation": {
+        "x": -0.04854,
+        "y": 0.05219,
+        "z": -0.00364,
+        "w": 0.99745
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0972,
+      "ny": -0.1038,
+      "nz": 0.9898
+    },
+    "disassembly_command": {
+      "tool_type": "SL4",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.09722083148175195,
+        0.10376948845550395,
+        -0.9898383722566426
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 47,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9928,
+    "pose": {
+      "position": {
+        "x": 0.16245,
+        "y": 0.09997,
+        "z": 0.37488
+      },
+      "orientation": {
+        "x": -0.04807,
+        "y": 0.05293,
+        "z": 0.00255,
+        "w": 0.99744
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0956,
+      "ny": -0.1058,
+      "nz": 0.9898
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.09562089306161338,
+        0.10582944963298568,
+        -0.9897761223632742
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 48,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9979,
+    "pose": {
+      "position": {
+        "x": -0.1397,
+        "y": 0.10477,
+        "z": 0.34924
+      },
+      "orientation": {
+        "x": -0.04715,
+        "y": 0.05392,
+        "z": 0.00255,
+        "w": 0.99743
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0938,
+      "ny": -0.1078,
+      "nz": 0.9897
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.09377511129962435,
+        0.10781108116727535,
+        -0.9897388540813613
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 49,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.7643,
+    "pose": {
+      "position": {
+        "x": -0.15781,
+        "y": 0.11504,
+        "z": 0.34684
+      },
+      "orientation": {
+        "x": -0.03493,
+        "y": 0.06953,
+        "z": 0.00244,
+        "w": 0.99697
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0693,
+      "ny": -0.1388,
+      "nz": 0.9879
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.0693099679522028,
+        0.1388109144834261,
+        -0.9878905092988491
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 50,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 1.0,
+    "pose": {
+      "position": {
+        "x": -0.09967,
+        "y": -0.08306,
+        "z": 0.33224
+      },
+      "orientation": {
+        "x": -0.05,
+        "y": 0.03939,
+        "z": 0.00197,
+        "w": 0.99797
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0996,
+      "ny": -0.0788,
+      "nz": 0.9919
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.0996425851022938,
+        0.07881870741020736,
+        -0.9918966511670035
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 51,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 1.0,
+    "pose": {
+      "position": {
+        "x": 0.18965,
+        "y": 0.13906,
+        "z": 0.37974
+      },
+      "orientation": {
+        "x": -0.05095,
+        "y": 0.05597,
+        "z": 0.0086,
+        "w": 0.99709
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1006,
+      "ny": -0.1125,
+      "nz": 0.9885
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.10063739099828055,
+        0.1124819127781731,
+        -0.9885443514738339
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 52,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9586,
+    "pose": {
+      "position": {
+        "x": 0.1634,
+        "y": 0.11207,
+        "z": 0.37564
+      },
+      "orientation": {
+        "x": -0.05189,
+        "y": 0.05081,
+        "z": 0.00264,
+        "w": 0.99736
+      }
+    },
+    "surface_normal": {
+      "nx": -0.1032,
+      "ny": -0.1016,
+      "nz": 0.9895
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.10323326487924288,
+        0.10163153682473303,
+        -0.9894513245961194
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 53,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 1.0,
+    "pose": {
+      "position": {
+        "x": 0.16292,
+        "y": -0.12801,
+        "z": 0.34911
+      },
+      "orientation": {
+        "x": -0.04511,
+        "y": 0.05256,
+        "z": 0.00238,
+        "w": 0.9976
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0897,
+      "ny": -0.1051,
+      "nz": 0.9904
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08974832457467119,
+        0.10508210518443821,
+        -0.9904054671729383
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 54,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.8781,
+    "pose": {
+      "position": {
+        "x": -0.14938,
+        "y": 0.12998,
+        "z": 0.35288
+      },
+      "orientation": {
+        "x": -0.04271,
+        "y": 0.05374,
+        "z": 0.0023,
+        "w": 0.99764
+      }
+    },
+    "surface_normal": {
+      "nx": -0.085,
+      "ny": -0.1074,
+      "nz": 0.9906
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08496773995752176,
+        0.1074251260678746,
+        -0.990575754526534
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 55,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "phillips",
+    "confidence": 0.7948,
+    "pose": {
+      "position": {
+        "x": -0.16598,
+        "y": 0.11133,
+        "z": 0.34883
+      },
+      "orientation": {
+        "x": -0.04793,
+        "y": 0.0595,
+        "z": 0.12696,
+        "w": 0.98896
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0797,
+      "ny": -0.1299,
+      "nz": 0.9883
+    },
+    "disassembly_command": {
+      "tool_type": "PH2",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.07969147454470096,
+        0.12985138092920812,
+        -0.9883258004097986
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 56,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9998,
+    "pose": {
+      "position": {
+        "x": 0.16135,
+        "y": 0.06738,
+        "z": 0.37091
+      },
+      "orientation": {
+        "x": -0.04145,
+        "y": 0.05778,
+        "z": 0.0024,
+        "w": 0.99747
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0824,
+      "ny": -0.1155,
+      "nz": 0.9899
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08241313279685679,
+        0.11547070256259417,
+        -0.9898861512276594
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 57,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "phillips",
+    "confidence": 0.8113,
+    "pose": {
+      "position": {
+        "x": -0.17154,
+        "y": 0.11773,
+        "z": 0.34713
+      },
+      "orientation": {
+        "x": -0.04293,
+        "y": 0.05101,
+        "z": 0.09104,
+        "w": 0.99361
+      }
+    },
+    "surface_normal": {
+      "nx": -0.076,
+      "ny": -0.1092,
+      "nz": 0.9911
+    },
+    "disassembly_command": {
+      "tool_type": "PH2",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.0760167411295434,
+        0.10918912318318431,
+        -0.9911100798834261
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 58,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9997,
+    "pose": {
+      "position": {
+        "x": -0.16363,
+        "y": 0.11996,
+        "z": 0.34938
+      },
+      "orientation": {
+        "x": -0.03899,
+        "y": 0.06208,
+        "z": 0.00243,
+        "w": 0.99731
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0775,
+      "ny": -0.124,
+      "nz": 0.9893
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.07746874066537539,
+        0.12401349338967049,
+        -0.9892518626098266
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 59,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.96,
+    "pose": {
+      "position": {
+        "x": 0.03439,
+        "y": -0.04488,
+        "z": 0.34969
+      },
+      "orientation": {
+        "x": -0.04404,
+        "y": 0.05226,
+        "z": 0.00231,
+        "w": 0.99766
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0876,
+      "ny": -0.1045,
+      "nz": 0.9907
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08762843621536179,
+        0.10446929196246495,
+        -0.9906600951907327
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 60,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 0.9876,
+    "pose": {
+      "position": {
+        "x": 0.16613,
+        "y": 0.15519,
+        "z": 0.38109
+      },
+      "orientation": {
+        "x": -0.04548,
+        "y": 0.05146,
+        "z": 0.02566,
+        "w": 0.99731
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0881,
+      "ny": -0.105,
+      "nz": 0.9906
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08806709406042726,
+        0.1049850612756963,
+        -0.9905666680505105
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 61,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "phillips",
+    "confidence": 0.9637,
+    "pose": {
+      "position": {
+        "x": -0.17282,
+        "y": 0.11408,
+        "z": 0.34972
+      },
+      "orientation": {
+        "x": -0.03956,
+        "y": 0.05798,
+        "z": 0.08394,
+        "w": 0.994
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0689,
+      "ny": -0.1219,
+      "nz": 0.9901
+    },
+    "disassembly_command": {
+      "tool_type": "PH2",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.06890669465405373,
+        0.12189879422431105,
+        -0.9901477422074507
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 62,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 0.9999,
+    "pose": {
+      "position": {
+        "x": 0.13132,
+        "y": 0.12131,
+        "z": 0.37395
+      },
+      "orientation": {
+        "x": -0.045,
+        "y": 0.05165,
+        "z": 0.02129,
+        "w": 0.99742
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0876,
+      "ny": -0.1049,
+      "nz": 0.9906
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08755989957458803,
+        0.10494561495752197,
+        -0.9906158094274872
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 63,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9999,
+    "pose": {
+      "position": {
+        "x": 0.03955,
+        "y": -0.09114,
+        "z": 0.34393
+      },
+      "orientation": {
+        "x": -0.04728,
+        "y": 0.04835,
+        "z": 0.00229,
+        "w": 0.99771
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0941,
+      "ny": -0.0967,
+      "nz": 0.9909
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.09412664432066711,
+        0.09668674314184812,
+        -0.990854100526184
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 64,
+    "status": "UNCERTAIN",
+    "screw_class": "uncertain",
+    "confidence": 0.5341,
+    "pose": {
+      "position": {
+        "x": -0.14879,
+        "y": 0.10153,
+        "z": 0.3501
+      },
+      "orientation": {
+        "x": -0.04328,
+        "y": 0.05385,
+        "z": 0.00234,
+        "w": 0.99761
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0861,
+      "ny": -0.1076,
+      "nz": 0.9905
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08610926872750234,
+        0.10764472023567406,
+        -0.9904533346122867
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 636604785
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 65,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9994,
+    "pose": {
+      "position": {
+        "x": 0.05158,
+        "y": 0.02075,
+        "z": 0.35572
+      },
+      "orientation": {
+        "x": -0.04569,
+        "y": 0.05372,
+        "z": 0.00246,
+        "w": 0.99751
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0909,
+      "ny": -0.1074,
+      "nz": 0.9901
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.09089124811728716,
+        0.10738965933098654,
+        -0.99005365616438
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 66,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.655,
+    "pose": {
+      "position": {
+        "x": 0.19449,
+        "y": 0.13494,
+        "z": 0.38011
+      },
+      "orientation": {
+        "x": -0.04835,
+        "y": 0.05888,
+        "z": 0.00286,
+        "w": 0.99709
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0961,
+      "ny": -0.1177,
+      "nz": 0.9884
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.09607797635173776,
+        0.11770013736871177,
+        -0.9883904593446566
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 67,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9733,
+    "pose": {
+      "position": {
+        "x": 0.0433,
+        "y": -0.08255,
+        "z": 0.34637
+      },
+      "orientation": {
+        "x": -0.04385,
+        "y": 0.05212,
+        "z": 0.00229,
+        "w": 0.99767
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0873,
+      "ny": -0.1042,
+      "nz": 0.9907
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08726391289901642,
+        0.10420362935022977,
+        -0.9907202496849415
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 68,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9431,
+    "pose": {
+      "position": {
+        "x": -0.14534,
+        "y": 0.03337,
+        "z": 0.33932
+      },
+      "orientation": {
+        "x": -0.04258,
+        "y": 0.05233,
+        "z": 0.00223,
+        "w": 0.99772
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0847,
+      "ny": -0.1046,
+      "nz": 0.9909
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08473163467032274,
+        0.10460418858423337,
+        -0.9908978321788424
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 69,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 0.9255,
+    "pose": {
+      "position": {
+        "x": 0.12094,
+        "y": 0.07949,
+        "z": 0.37248
+      },
+      "orientation": {
+        "x": -0.04518,
+        "y": 0.05214,
+        "z": 0.01819,
+        "w": 0.99745
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0882,
+      "ny": -0.1057,
+      "nz": 0.9905
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08823806216567193,
+        0.10565781109259065,
+        -0.9904799197057805
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 70,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 0.8345,
+    "pose": {
+      "position": {
+        "x": 0.05323,
+        "y": 0.03432,
+        "z": 0.35913
+      },
+      "orientation": {
+        "x": -0.04401,
+        "y": 0.05225,
+        "z": 0.00265,
+        "w": 0.99766
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0875,
+      "ny": -0.1045,
+      "nz": 0.9907
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08753617718736342,
+        0.10448396292287598,
+        -0.9906667043841504
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 71,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 1.0,
+    "pose": {
+      "position": {
+        "x": 0.08587,
+        "y": -0.09009,
+        "z": 0.34828
+      },
+      "orientation": {
+        "x": -0.0422,
+        "y": 0.05382,
+        "z": -0.03364,
+        "w": 0.99709
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0878,
+      "ny": -0.1045,
+      "nz": 0.9906
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.0877821354125585,
+        0.10448959259504133,
+        -0.9906443467469713
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 72,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9751,
+    "pose": {
+      "position": {
+        "x": 0.07214,
+        "y": 0.14119,
+        "z": 0.36993
+      },
+      "orientation": {
+        "x": -0.04489,
+        "y": 0.05233,
+        "z": 0.00235,
+        "w": 0.99762
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0893,
+      "ny": -0.1046,
+      "nz": 0.9905
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08932076165378273,
+        0.10462328269819818,
+        -0.9904926906620972
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 73,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 0.9855,
+    "pose": {
+      "position": {
+        "x": -0.03976,
+        "y": 0.03928,
+        "z": 0.35198
+      },
+      "orientation": {
+        "x": -0.04734,
+        "y": 0.04968,
+        "z": 0.06227,
+        "w": 0.9957
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0881,
+      "ny": -0.1048,
+      "nz": 0.9906
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08807913409525325,
+        0.10483119357442597,
+        -0.9905818931268588
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 74,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9688,
+    "pose": {
+      "position": {
+        "x": 0.11636,
+        "y": 0.12259,
+        "z": 0.37336
+      },
+      "orientation": {
+        "x": -0.04373,
+        "y": 0.05344,
+        "z": 0.00234,
+        "w": 0.99761
+      }
+    },
+    "surface_normal": {
+      "nx": -0.087,
+      "ny": -0.1068,
+      "nz": 0.9905
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.08700294521178274,
+        0.10683866106515871,
+        -0.9904625121761448
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 75,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 0.9999,
+    "pose": {
+      "position": {
+        "x": -0.14005,
+        "y": 0.04806,
+        "z": 0.34468
+      },
+      "orientation": {
+        "x": -0.04231,
+        "y": 0.05349,
+        "z": -0.02026,
+        "w": 0.99747
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0866,
+      "ny": -0.105,
+      "nz": 0.9907
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.0865760082431618,
+        0.10500311792103136,
+        -0.990696189567489
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 76,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 1.0,
+    "pose": {
+      "position": {
+        "x": -0.0398,
+        "y": -0.04531,
+        "z": 0.34068
+      },
+      "orientation": {
+        "x": -0.04329,
+        "y": 0.05291,
+        "z": -0.01006,
+        "w": 0.99761
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0874,
+      "ny": -0.1047,
+      "nz": 0.9907
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08743118406335118,
+        0.10470166807023851,
+        -0.9906529910905181
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 77,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 0.9981,
+    "pose": {
+      "position": {
+        "x": 0.19606,
+        "y": 0.14497,
+        "z": 0.38319
+      },
+      "orientation": {
+        "x": -0.04748,
+        "y": 0.05529,
+        "z": 0.00263,
+        "w": 0.99734
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0944,
+      "ny": -0.1105,
+      "nz": 0.9894
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.09442318825690978,
+        0.11053447968864683,
+        -0.9893767686373884
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 78,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 1.0,
+    "pose": {
+      "position": {
+        "x": -0.08949,
+        "y": 0.06591,
+        "z": 0.34787
+      },
+      "orientation": {
+        "x": -0.0418,
+        "y": 0.05389,
+        "z": -0.03348,
+        "w": 0.99711
+      }
+    },
+    "surface_normal": {
+      "nx": -0.087,
+      "ny": -0.1047,
+      "nz": 0.9907
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08696838382065464,
+        0.10467912235841674,
+        -0.9906961095905722
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 79,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "phillips",
+    "confidence": 0.6225,
+    "pose": {
+      "position": {
+        "x": 0.16848,
+        "y": 0.12366,
+        "z": 0.37812
+      },
+      "orientation": {
+        "x": -0.0493,
+        "y": 0.04775,
+        "z": 0.1085,
+        "w": 0.99172
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0874,
+      "ny": -0.1054,
+      "nz": 0.9906
+    },
+    "disassembly_command": {
+      "tool_type": "PH2",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08742296255432556,
+        0.10540833924620274,
+        -0.9905787740687677
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 80,
+    "status": "READY_FOR_DISASSEMBLY",
+    "screw_class": "allen",
+    "confidence": 0.9985,
+    "pose": {
+      "position": {
+        "x": 0.03332,
+        "y": 0.04145,
+        "z": 0.35664
+      },
+      "orientation": {
+        "x": -0.04542,
+        "y": 0.05131,
+        "z": 0.02617,
+        "w": 0.99731
+      }
+    },
+    "surface_normal": {
+      "nx": -0.0879,
+      "ny": -0.1047,
+      "nz": 0.9906
+    },
+    "disassembly_command": {
+      "tool_type": "H2.5",
+      "torque_direction": "CCW",
+      "approach_vector": [
+        0.08790487557032721,
+        0.10472994091768703,
+        -0.9906080821022727
+      ]
+    }
+  },
+  {
+    "header": {
+      "stamp": {
+        "sec": 1786309902,
+        "nanosec": 637598276
+      },
+      "frame_id": "camera_color_optical_frame"
+    },
+    "target_id": 81,
+    "status": "NON_SCREW",
+    "screw_class": "non_screw",
+    "confidence": 1.0,
+    "pose": {
+      "position": {
+        "x": 0.0458,
+        "y": -0.10992,
+        "z": 0.34351
+      },
+      "orientation": {
+        "x": -0.10259,
+        "y": -0.02057,
+        "z": -0.00212,
+        "w": 0.99451
+      }
+    },
+    "surface_normal": {
+      "nx": -0.204,
+      "ny": 0.0413,
+      "nz": 0.9781
+    },
+    "disassembly_command": {
+      "tool_type": "NONE",
+      "torque_direction": "NONE",
+      "approach_vector": [
+        0.20395707012156655,
+        -0.0413408077542219,
+        -0.9781065643178432
+      ]
+    }
+  }
+]

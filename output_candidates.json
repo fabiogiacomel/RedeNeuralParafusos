@@ -1,0 +1,274 @@
+[
+  {
+    "candidate_id": 1,
+    "center": {
+      "x": 99,
+      "y": 99
+    },
+    "radius": 12.0,
+    "combined_math_score": 0.9007,
+    "feature_vector": [
+      0.9,
+      12.0,
+      0.7878,
+      195.1547,
+      95.1767
+    ]
+  },
+  {
+    "candidate_id": 2,
+    "center": {
+      "x": 99,
+      "y": 81
+    },
+    "radius": 12.0,
+    "combined_math_score": 0.899,
+    "feature_vector": [
+      0.9,
+      12.0,
+      0.7829,
+      193.4305,
+      94.3578
+    ]
+  },
+  {
+    "candidate_id": 3,
+    "center": {
+      "x": 710,
+      "y": 160
+    },
+    "radius": 21.46,
+    "combined_math_score": 0.8964,
+    "feature_vector": [
+      0.9048,
+      21.4553,
+      0.9784,
+      121.768,
+      51.1057
+    ]
+  },
+  {
+    "candidate_id": 4,
+    "center": {
+      "x": 90,
+      "y": 90
+    },
+    "radius": 25.68,
+    "combined_math_score": 0.8712,
+    "feature_vector": [
+      0.9031,
+      25.6819,
+      0.9552,
+      63.135,
+      73.9502
+    ]
+  },
+  {
+    "candidate_id": 5,
+    "center": {
+      "x": 110,
+      "y": 500
+    },
+    "radius": 28.75,
+    "combined_math_score": 0.8542,
+    "feature_vector": [
+      0.9,
+      28.7529,
+      0.9421,
+      49.7285,
+      87.6898
+    ]
+  },
+  {
+    "candidate_id": 6,
+    "center": {
+      "x": 700,
+      "y": 520
+    },
+    "radius": 17.79,
+    "combined_math_score": 0.8493,
+    "feature_vector": [
+      0.9,
+      17.7874,
+      0.9687,
+      42.6164,
+      167.8528
+    ]
+  },
+  {
+    "candidate_id": 7,
+    "center": {
+      "x": 660,
+      "y": 460
+    },
+    "radius": 27.14,
+    "combined_math_score": 0.8305,
+    "feature_vector": [
+      0.9,
+      27.1422,
+      0.9866,
+      114.8956,
+      24.0608
+    ]
+  },
+  {
+    "candidate_id": 8,
+    "center": {
+      "x": 160,
+      "y": 480
+    },
+    "radius": 10.82,
+    "combined_math_score": 0.8191,
+    "feature_vector": [
+      0.919,
+      10.8168,
+      0.999,
+      181.813,
+      15.8846
+    ]
+  },
+  {
+    "candidate_id": 9,
+    "center": {
+      "x": 620,
+      "y": 140
+    },
+    "radius": 12.97,
+    "combined_math_score": 0.8093,
+    "feature_vector": [
+      0.9217,
+      12.9706,
+      0.9632,
+      35.8521,
+      68.0301
+    ]
+  },
+  {
+    "candidate_id": 10,
+    "center": {
+      "x": 220,
+      "y": 150
+    },
+    "radius": 9.91,
+    "combined_math_score": 0.7739,
+    "feature_vector": [
+      0.9217,
+      9.9084,
+      0.9715,
+      237.491,
+      1.3721
+    ]
+  },
+  {
+    "candidate_id": 11,
+    "center": {
+      "x": 657,
+      "y": 477
+    },
+    "radius": 16.0,
+    "combined_math_score": 0.7496,
+    "feature_vector": [
+      0.9,
+      16.0,
+      0.8771,
+      60.9692,
+      38.2587
+    ]
+  },
+  {
+    "candidate_id": 12,
+    "center": {
+      "x": 680,
+      "y": 80
+    },
+    "radius": 24.31,
+    "combined_math_score": 0.7,
+    "feature_vector": [
+      0.9056,
+      24.3076,
+      0.9995,
+      34.8529,
+      21.6251
+    ]
+  },
+  {
+    "candidate_id": 13,
+    "center": {
+      "x": 97,
+      "y": 500
+    },
+    "radius": 15.0,
+    "combined_math_score": 0.6907,
+    "feature_vector": [
+      0.9,
+      15.0,
+      0.6867,
+      145.922,
+      10.1478
+    ]
+  },
+  {
+    "candidate_id": 14,
+    "center": {
+      "x": 117,
+      "y": 489
+    },
+    "radius": 14.0,
+    "combined_math_score": 0.6852,
+    "feature_vector": [
+      0.9,
+      14.0,
+      0.6404,
+      157.8021,
+      14.4167
+    ]
+  },
+  {
+    "candidate_id": 15,
+    "center": {
+      "x": 133,
+      "y": 500
+    },
+    "radius": 17.0,
+    "combined_math_score": 0.6838,
+    "feature_vector": [
+      0.9,
+      17.0,
+      0.5682,
+      86.4079,
+      34.8371
+    ]
+  },
+  {
+    "candidate_id": 16,
+    "center": {
+      "x": 113,
+      "y": 512
+    },
+    "radius": 16.0,
+    "combined_math_score": 0.6784,
+    "feature_vector": [
+      0.9,
+      16.0,
+      0.6187,
+      129.2492,
+      14.724
+    ]
+  },
+  {
+    "candidate_id": 17,
+    "center": {
+      "x": 475,
+      "y": 145
+    },
+    "radius": 29.0,
+    "combined_math_score": 0.6275,
+    "feature_vector": [
+      0.9,
+      29.0,
+      0.9618,
+      27.443,
+      4.378
+    ]
+  }
+]
