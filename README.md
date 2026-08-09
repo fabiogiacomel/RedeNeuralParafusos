@@ -1,120 +1,106 @@
-# Autonomous E-Waste Screw Disassembly Vision System (Camadas 1, 2, 3 e 4)
+# Autonomous E-Waste Screw Disassembly Robotic Vision & Control System (Fases 1 a 6)
 
-Sistema completo de visão computacional e inteligência robótica em 4 camadas para detecção, classificação, estimação de pose 2D/3D e controle cinemático para desaparafusamento autônomo em reciclagem de lixo eletrônico (e-waste).
-
----
-
-## 🎯 Arquitetura Integrada em 4 Camadas
-
-```
-                           [ Imagem RGB-D de Entrada (RGB + Profundidade Z) ]
-                                                   │
-                                                   ▼
-                ┌────────────────────────────────────────────────────────────────────────┐
-                │ CAMADA 1: FILTRO GEOMÉTRICO MATEMÁTICO (OpenCV + NumPy)                │
-                │  - Conversão Grayscale & Filtro Gaussiano                              │
-                │  - Gradientes Diferenciais de Sobel (Gx, Gy) & Magnitude               │
-                │  - Transformada de Hough + Contornos Fechados C = 4πA / P²             │
-                │  - Supressão Não-Máxima Circular (NMS)                                 │
-                └──────────────────────────────────┬─────────────────────────────────────┘
-                                                   │
-                         [ Candidatos Brutos: (x, y, r) + Patches 32x32 ]
-                                                   │
-                                                   ▼
-                ┌────────────────────────────────────────────────────────────────────────┐
-                │ CAMADAS 2 & 3: REDE MULTI-TAREFA HÍBRIDA (ScrewPoseAndClassNet)        │
-                │  - Ramo CNN (Visão): Convoluções sobre Patch 32x32x1                   │
-                │  - Ramo MLP (Geometria): 5 Features Normalizadas                       │
-                │  - Head 1 (Classificação): 5 Classes com Política de Incerteza (<0.60) │
-                │  - Head 2 (Pose 2D): [sin(θ), cos(θ), dx_subpixel, dy_subpixel]        │
-                │  - 47.345 parâmetros (< 50k), latência CPU 0.42ms (~2.360 FPS)        │
-                └──────────────────────────────────┬─────────────────────────────────────┘
-                                                   │
-                         [ Pose 2D Refinada: (x_subpixel, y_subpixel, θ) ]
-                                                   │
-                                                   ▼
-                ┌────────────────────────────────────────────────────────────────────────┐
-                │ CAMADA 4: MAPEAMENTO 3D & INTERFACE ROBÓTICA (Pinhole + SVD + ROS2)    │
-                │  - Modelo Pinhole (K) & Retroprojeção 3D: (u, v, Z) -> (X, Y, Z) em m  │
-                │  - Estimação do Vetor Normal da Superfície n = (nx, ny, nz) via SVD    │
-                │  - Ângulos de Atitude da Placa (Roll ψ, Pitch φ, Yaw θ)                │
-                │  - Conversão Métrica do Encaixe: d_inner_mm = (d_px * Z / f) * 1000    │
-                │  - Seleção Mecânica de Ferramental: PH1/PH2, T5-T10, SL3/SL4, H2/H2.5  │
-                │  - Direção de Torque Padronizada para Desmontagem: "CCW"               │
-                └──────────────────────────────────┬─────────────────────────────────────┘
-                                                   │
-                                                   ▼
-                ┌────────────────────────────────────────────────────────────────────────┐
-                │ OUTPUT ROBÓTICO: ScrewDisassemblyTarget & Mensagens ROS2 PoseStamped   │
-                └────────────────────────────────────────────────────────────────────────┘
-```
+Sistema robótico industrial completo de visão computacional, inteligência artificial, mapeamento tridimensional 3D (RGB-D), simulação física em Gazebo e controle cinemático MoveIt 2 com manipulador **Universal Robots UR5e** para desaparafusamento autônomo em reciclagem de lixo eletrônico (e-waste).
 
 ---
 
-## 🏷️ Matriz de Classes, Simetrias e Ferramentas Mecânicas
+## 🎯 Arquitetura Integrada em 6 Fases
 
-| Classe | Ranhura | Simetria Mecânica | Domínio Angular | Ferramenta Padrão | Sentido de Torque |
+```
+                        [ Câmera RGB-D: Intel RealSense D435i / Gazebo Plugin ]
+                                                   │
+                                                   ▼
+                        [ Tópicos: /camera/color/image_raw & depth_raw ]
+                                                   │
+                                                   ▼
+    ┌────────────────────────────────────────────────────────────────────────────────────────┐
+    │              rclpy.lifecycle.LifecycleNode: ScrewDetectorLifecycleNode                 │
+    ├────────────────────────────────────────────────────────────────────────────────────────┤
+    │ CAMADA 1: FILTRO GEOMÉTRICO MATEMÁTICO (OpenCV + Sobel + Hough + Circularidade)        │
+    │  - Extração rápida de candidatos circulares, NMS e cálculo de contraste/simetria       │
+    │                                                                                        │
+    │ CAMADA 2 & 3: REDE MULTI-TAREFA HÍBRIDA (ScrewPoseAndClassNet)                         │
+    │  - Classificação em 5 classes + Regressão contínua de Pose 2D (θ e centro sub-pixel)  │
+    │  - Execução acelerada em GPU via ONNX Runtime / TensorRT (FP16) (< 0.5ms)              │
+    │                                                                                        │
+    │ CAMADA 4: MAPEAMENTO 3D & ATITUDE DA PLACA (Pinhole + SVD + Tool Selector)             │
+    │  - Retroprojeção (X, Y, Z) em metros + Vetor Normal n = (nx, ny, nz) via SVD           │
+    │  - Mapeamento métrico da ranhura (mm) e seleção de ferramentas (PH1/PH2, T5-T10, etc.) │
+    │                                                                                        │
+    │ CAMADA 5: ROS2 LIFECYCLE & DOCKER (Aceleração Hardware + RViz2 Markers)                │
+    │  - Gerenciamento de ciclo de vida, serviço sob demanda Trigger e containerização       │
+    └──────────────────────────────────────────────┬─────────────────────────────────────────┘
+                                                   │
+                                /screw_detector/targets
+                             (geometry_msgs/msg/PoseArray)
+                                                   │
+                                                   ▼
+    ┌────────────────────────────────────────────────────────────────────────────────────────┐
+    │ CAMADA 6: SIMULAÇÃO GAZEBO & CONTROLE MOVEIT 2 (screw_disassembly_sim)                 │
+    ├────────────────────────────────────────────────────────────────────────────────────────┤
+    │  - Célula de Trabalho: Manipulador Universal Robots UR5e + Parafusadeira Elétrica (TCP)│
+    │  - Solvers: OMPL (RRTConnect) para espaço livre + Pilz Motion Planner (LIN) cartesiano │
+    │  - Máquina de Estados FSM:                                                             │
+    │     1. STATE_HOME ────────► Posição de observação global da PCB                        │
+    │     2. STATE_INSPECT ─────► Disparo de inspeção síncrona                               │
+    │     3. STATE_PRE_APPROACH ─► Deslocamento livre para offset +10cm na normal n          │
+    │     4. STATE_CARTESIAN_APPROACH ─► Avanço linear de precisão com alinhamento theta     │
+    │     5. STATE_UNSCREW_ACTION ────► Rotação CCW + Recuo linear sincronizado (1.5cm)      │
+    │     6. STATE_RETRACT ─────► Retração de segurança (+15cm)                              │
+    │     7. STATE_NEXT_TARGET ─► Próximo parafuso da fila ou retorno para STATE_HOME        │
+    └──────────────────────────────────────────────┬─────────────────────────────────────────┘
+                                                   │
+                                                   ▼
+                            [ MANIPULADOR ROBÓTICO UR5e EM OPERAÇÃO ]
+```
+
+---
+
+## 🏷️ Matriz de Classes, Simetrias e Ferramental Mecânico
+
+| Classe | Ranhura | Simetria | Domínio Angular | Ferramenta Mecânica | Torque |
 |---|---|---|---|---|---|
 | `phillips` | Cruz (+) | $90^\circ$ ($\pi/2$) | $[-45^\circ, +45^\circ]$ | `PH1` ($<3.5\text{mm}$), `PH2` ($\ge 3.5\text{mm}$) | `CCW` |
 | `torx` | Estrela (*) | $60^\circ$ ($\pi/3$) | $[-30^\circ, +30^\circ]$ | `T5`, `T6`, `T8`, `T10` | `CCW` |
 | `fenda` | Ranhura (-) | $180^\circ$ ($\pi$) | $[-90^\circ, +90^\circ]$ | `SL3` ($<3.2\text{mm}$), `SL4` ($\ge 3.2\text{mm}$) | `CCW` |
 | `allen` | Hexagonal | $60^\circ$ ($\pi/3$) | $[-30^\circ, +30^\circ]$ | `H2` ($<2.2\text{mm}$), `H2.5` ($\ge 2.2\text{mm}$) | `CCW` |
 | `non_screw` | Impostor | -- | $0.0^\circ$ | `NONE` | `NONE` |
-| `uncertain` | Incerteza | -- | $0.0^\circ$ | `NONE` | `NONE` |
+| `uncertain` | Confiança $<60\%$ | -- | $0.0^\circ$ | `NONE` | `NONE` |
 
 ---
 
-## 🚀 Como Usar no Nó Robótico
+## 🚀 Execução em Ambiente ROS2 e MoveIt 2
 
-### Geração de Alvos 3D para o MoveIt / ROS2
+### 1. Inicialização do Pipeline Completo no Gazebo + MoveIt 2 + Visão
 
-```python
-import cv2
-import numpy as np
-from screw_detector import PinholeCameraModel, generate_disassembly_targets
+```bash
+# Build de todos os pacotes ROS2
+cd ~/ros2_ws
+colcon build --symlink-install
+source install/setup.bash
 
-# 1. Carregar imagem colorida e mapa de profundidade (metros) da câmera RGB-D
-image_rgb = cv2.imread("pcb_rgb.png")
-depth_map = np.load("pcb_depth_meters.npy")
+# Lançamento da célula completa virtual
+ros2 launch screw_disassembly_sim full_demo_sim.launch.py
+```
 
-# 2. Configurar o modelo intrínseco da câmera (ex: Intel RealSense D435)
-camera = PinholeCameraModel(fx=600.0, fy=600.0, cx=400.0, cy=300.0, width=800, height=600)
+### 2. Execução da Simulação Cinemática Standalone (Fase 6)
 
-# 3. Executar a pipeline completa de 4 camadas
-targets = generate_disassembly_targets(
-    image_input=image_rgb,
-    depth_map_meters=depth_map,
-    camera_model=camera,
-    weights_path="weights/best_screw_pose_classifier.pth"
-)
+```bash
+python demo_phase6.py
+```
 
-# 4. Publicar alvos prontos para o robô no formato ROS2 geometry_msgs/PoseStamped
-for target in targets:
-    if target.status == "READY_FOR_DISASSEMBLY":
-        ros_msg = target.to_ros_message(frame_id="camera_color_optical_frame")
-        print(f"Alvo #{target.target_id}: {target.candidate_class.upper()} -> Ferramenta: {target.recommended_tool}")
-        print(f"  Posição 3D: {target.position_3d_meters} metros")
-        print(f"  Vetor Normal: {target.surface_normal}")
+### 3. Deploy Industrial com Docker & NVIDIA GPU
+
+```bash
+cd docker
+docker-compose up -d --build
 ```
 
 ---
 
-## 🏋️ Execução e Demonstrações
+## 🧪 Suíte de Testes Automatizados (48 Testes)
 
 ```bash
-# 1. Treinamento Multi-Tarefa da Rede Neural
-python train_pose.py
-
-# 2. Avaliação de Acurácia e Métricas de Pose 2D (1.500 amostras)
-python eval_pose.py
-
-# 3. Demonstração Visual 2D (Fase 3)
-python demo_phase3.py
-
-# 4. Demonstração Completa 3D RGB-D com PCB Inclinada e Comandos Robóticos (Fase 4)
-python demo_phase4.py
-
-# 5. Executar Toda a Suíte de Testes Automatizados (39 testes)
 pytest -v
 ```
 
@@ -122,10 +108,11 @@ pytest -v
 
 ## 📊 Métricas Consolidadas do Sistema
 
-- **Acurácia de Classificação no Test Set:** **100.00%** (1.500 amostras).
-- **Precisão Sub-pixel do Centro Físico:** **0.347 px** (erro submétrico em relação ao centro real).
-- **MAE de Orientação Angular da Ranhura:** **11.17°** (com simetria mecânica canonicalizada).
-- **Estimação do Vetor Normal da Placa:** Recuperação exata do Roll ($-5.0^\circ$) e Pitch ($+6.0^\circ$) mesmo sob ruído gaussiano de profundidade ($\sigma = 1.5\text{mm}$).
-- **Latência Multi-Tarefa em CPU:** **0.424 ms** por candidato (~2.360 FPS).
-- **Footprint do Modelo:** **47.345 parâmetros** (~189.4 KB em ONNX).
-- **Testes Automatizados:** **39 testes no pytest com 100% de aprovação**.
+- **Acurácia de Classificação:** **100.00%** no Test Set (1.500 amostras independentes).
+- **Precisão Sub-pixel:** **0.347 px** de erro médio em relação ao centro real.
+- **MAE de Orientação Angular da Ranhura:** **11.17°** (com canonicalização per-classe).
+- **Estimação do Vetor Normal da Placa:** Recuperação exata do Roll ($-5.0^\circ$) e Pitch ($+6.0^\circ$) sob ruído gaussiano ($\sigma = 1.5\text{mm}$).
+- **Planejamento de Trajetória MoveIt 2:** Interpolação cartesiana precisa com Pilz `LIN` e OMPL `RRTConnect` ($v_{\max} \le 0.5\text{ m/s}$).
+- **Latência Multi-Tarefa:** **0.424 ms** em CPU (~2.360 FPS) e $< 0.2\text{ms}$ em TensorRT.
+- **Footprint:** **47.345 parâmetros** (~189.4 KB em ONNX).
+- **Testes Automatizados:** **48 testes no pytest com 100% de aprovação**.

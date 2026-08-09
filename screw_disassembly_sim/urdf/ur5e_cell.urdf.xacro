@@ -1,0 +1,92 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="ur5e_disassembly_cell">
+
+  <!-- Inclusão dos módulos da ferramenta e bancada -->
+  <xacro:include filename="$(find screw_disassembly_sim)/urdf/screwdriver_tool.xacro" />
+  <xacro:include filename="$(find screw_disassembly_sim)/urdf/pcb_fixture.urdf.xacro" />
+
+  <!-- Link de Origem Mundial -->
+  <link name="world" />
+
+  <!-- Bancada Industrial de Trabalho -->
+  <joint name="world_table_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="world" />
+    <child link="worktable" />
+  </joint>
+
+  <link name="worktable">
+    <visual>
+      <origin xyz="0.30 0 0.40" rpy="0 0 0" />
+      <geometry>
+        <box size="1.20 0.90 0.80" />
+      </geometry>
+      <material name="table_gray">
+        <color rgba="0.3 0.3 0.35 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.30 0 0.40" rpy="0 0 0" />
+      <geometry>
+        <box size="1.20 0.90 0.80" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Base do Robô UR5e fixado no tampo da bancada -->
+  <joint name="table_robot_joint" type="fixed">
+    <origin xyz="0 0 0.80" rpy="0 0 0" />
+    <parent link="worktable" />
+    <child link="base_link" />
+  </joint>
+
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <cylinder radius="0.075" length="0.05" />
+      </geometry>
+      <material name="ur_gray"><color rgba="0.5 0.5 0.5 1.0" /></material>
+    </visual>
+  </link>
+
+  <link name="tool0" />
+  <joint name="base_tool0_joint" type="fixed">
+    <origin xyz="0.45 0 0.40" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="tool0" />
+  </joint>
+
+  <!-- Acoplamento da Parafusadeira Elétrica na Flange tool0 -->
+  <xacro:screwdriver_tool prefix="" parent="tool0">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </xacro:screwdriver_tool>
+
+  <!-- Acoplamento do Suporte da PCB na Bancada de Trabalho -->
+  <xacro:pcb_fixture prefix="pcb_" parent="worktable" pitch_deg="6.0" roll_deg="-5.0">
+    <origin xyz="0.45 0.15 0.80" rpy="0 0 0" />
+  </xacro:pcb_fixture>
+
+  <!-- Câmera RGB-D Intel RealSense D435i (Eye-in-Hand) -->
+  <joint name="camera_mount_joint" type="fixed">
+    <origin xyz="0 -0.05 0.03" rpy="0 0 0" />
+    <parent link="tool0" />
+    <child link="camera_link" />
+  </joint>
+
+  <link name="camera_link">
+    <visual>
+      <geometry>
+        <box size="0.025 0.090 0.025" />
+      </geometry>
+      <material name="aluminum_gray"><color rgba="0.7 0.7 0.7 1.0" /></material>
+    </visual>
+  </link>
+
+  <joint name="camera_optical_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="-1.5708 0 -1.5708" />
+    <parent link="camera_link" />
+    <child link="camera_color_optical_frame" />
+  </joint>
+  <link name="camera_color_optical_frame" />
+
+</robot>

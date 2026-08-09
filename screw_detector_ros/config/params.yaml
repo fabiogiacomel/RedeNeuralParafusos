@@ -1,0 +1,18 @@
+screw_detector_node:
+  ros__parameters:
+    # Tópicos da câmera RGB-D
+    color_topic: "/camera/color/image_raw"
+    depth_topic: "/camera/aligned_depth_to_color/image_raw"
+    camera_info_topic: "/camera/camera_info"
+    frame_id: "camera_color_optical_frame"
+
+    # Modelos e Provedores de Execução (TensorRT / CUDA / CPU)
+    onnx_model_path: "weights/screw_pose_classifier.onnx"
+    weights_path: "weights/best_screw_pose_classifier.pth"
+    preferred_provider: "TensorRTExecutionProvider"  # "TensorRTExecutionProvider", "CUDAExecutionProvider", "CPUExecutionProvider"
+
+    # Limiares de Decisão
+    confidence_threshold: 0.60
+    min_radius: 8
+    max_radius: 50
+    circularity_threshold: 0.65
